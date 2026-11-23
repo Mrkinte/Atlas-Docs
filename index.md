@@ -19,7 +19,7 @@ hero:
 :::: cols
 ::: col vcenter
 # 卡片 & 布局
-- 目前支持10种Card，支持桌面端、移动端两种布局。
+- 现已支持12种卡片，桌面端、移动端双端布局。
 - 支持“仅登录可见”，保护你的隐私。
 :::
 ::: col vcenter hcenter
@@ -36,6 +36,19 @@ hero:
 - 可交互、播放语音、接管通知弹窗...
 - 支持上传自己的Live2D模型。
 - 专为Atlas开发的Live2D模型编辑软件[Live2D Studio](/docs/live2d-studio)。
+:::
+::::
+
+<br><br>
+:::: cols
+::: col vcenter
+# 分组
+- 1.2.0版本开始支持卡片分组，更好的管理你的书签。
+- 卡片在各分组之间可以自由拖拽。
+:::
+::: col vcenter hcenter
+<img class="md-img-light" src="/images/home/group.png" alt=""/>
+<img class="md-img-dark" src="/images/home/group-dark.png" alt=""/>
 :::
 ::::
 
