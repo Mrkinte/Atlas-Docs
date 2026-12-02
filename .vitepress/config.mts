@@ -1,16 +1,18 @@
 import { defineConfig } from "vitepress";
 import container from "markdown-it-container";
 
+const base = "/Atlas-Docs/";
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   lang: "zh-CN",
   title: "Atlas",
-  base: "/Atlas-Docs/",
+  base,
   description: "你的首页，由你定义",
   head: [
     [
       "link",
-      { rel: "icon", type: "image/svg+xml", href: "public/images/favicon.svg" },
+      { rel: "icon", type: "image/svg+xml", href: `${base}images/favicon.svg` },
     ],
     [
       "script",
