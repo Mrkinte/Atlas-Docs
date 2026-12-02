@@ -14,6 +14,12 @@ Atlas 提供了 Chrome / Firefox 扩展，用于把当前网页或浏览器书�
 - **仅登录可见**：导入或保存时可直接把卡片设为仅登录可见。
 - **连接设置**：配置 Atlas 服务器地址、测试连接、登录与退出登录。
 
+## 下载
+
+- [Chrome & Edge](/public/extension/atlas-extension-v0.1.0-chrome.zip)
+
+- [Firefox](/public/extension/atlas-extension-v0.1.0-firefox.zip)
+
 ## 安装
 
 扩展源码位于 Atlas 仓库的 `extension/` 目录，使用 WebExtension Manifest V3，同一套代码可构建 Chrome 与 Firefox 版本。
