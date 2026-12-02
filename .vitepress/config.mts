@@ -10,7 +10,7 @@ export default defineConfig({
   head: [
     [
       "link",
-      { rel: "icon", type: "image/svg+xml", href: "/images/favicon.svg" },
+      { rel: "icon", type: "image/svg+xml", href: "public/images/favicon.svg" },
     ],
     [
       "script",
