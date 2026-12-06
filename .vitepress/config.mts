@@ -75,6 +75,7 @@ export default defineConfig({
         items: [
           { text: "首页与布局", link: "/docs/features/home" },
           { text: "卡片", link: "/docs/features/cards" },
+          { text: "卡片扩展", link: "/docs/features/card-extensions" },
           { text: "站点设置", link: "/docs/features/settings" },
           { text: "系统状态", link: "/docs/features/system-status" },
           { text: "Docker", link: "/docs/features/docker" },
