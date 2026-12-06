@@ -10,6 +10,10 @@ Atlas 的看板娘基于开源项目 `oh-my-live2d` 开发，支持上传自己�
 目前只测试了多款 `.moc3` 模型，未对早期版本的 `.moc` 模型进行测试。上传的 ZIP 中需要包含至少一个 `.model3.json`。
 :::
 
+::: warning 模型分享
+模型分享已迁移至[https://mrkinte.github.io/Live2D-Studio-Docs/docs/models.html](https://mrkinte.github.io/Live2D-Studio-Docs/docs/models.html)，请前往新地址下载。
+:::
+
 ## 启用看板娘
 
 1. 进入「设置 → 看板娘」。
@@ -207,13 +211,6 @@ Atlas 使用一个可选的展示清单来提供更友好的动作名称、台�
 - 菜单中可以切换动作、表情、服装，关闭看板娘，切换边缘吸附，或进入尺寸调整。
 - 进入「调整尺寸」后拖动右下角手柄改变大小。
 - 位置和尺寸按模型分别保存。
-
-## 模型分享
-
-| 名称 | 展示图 | 下载 |
-| --- | :---: | :---: |
-| 阿尔萨斯-圣宵之鬼的醉意 | <img src="/images/docs/live2d/shared-model1.png" alt=""/> | [下载](/shared-live2d/阿尔萨斯-圣宵之鬼的醉意.zip) |
-| 冈依沙瓦号-真我的显影 | <img src="/images/docs/live2d/shared-model2.png" alt=""/> | [下载](/shared-live2d/冈依沙瓦号-真我的显影.zip) |
 
 ## 编辑模型
 
