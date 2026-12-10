@@ -6,6 +6,10 @@ outline: deep
 
 Atlas 提供了 Chrome / Firefox 扩展，用于把当前网页或浏览器书签快速保存为 Atlas 卡片。
 
+::: tip 飞牛网关模式
+受限于技术原因，若 Atlas 使用了飞牛网关模式进行部署，那么v0.1.0版本的“用户名+密码”连接方式将无法使用，请下载v0.2.0版本并使用扩展令牌进行连接。
+:::
+
 ## 功能
 
 - **保存当前网页**：读取当前标签页的标题和地址，选择目标分组后一键保存为 NAS 应用卡片。
@@ -14,11 +18,11 @@ Atlas 提供了 Chrome / Firefox 扩展，用于把当前网页或浏览器书�
 - **仅登录可见**：导入或保存时可直接把卡片设为仅登录可见。
 - **连接设置**：配置 Atlas 服务器地址、测试连接、登录与退出登录。
 
-## 下载
+## 下载（v0.2.0）
 
-- [Chrome & Edge](/public/extension/atlas-extension-v0.1.0-chrome.zip)
+- [Chrome & Edge](/public/extension/atlas-chrome-0.2.0.zip)
 
-- [Firefox](/public/extension/atlas-extension-v0.1.0-firefox.zip)
+- [Firefox](/public/extension/atlas-firefox-0.2.0.xpi)
 
 ## 安装
 
