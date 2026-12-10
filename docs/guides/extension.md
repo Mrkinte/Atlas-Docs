@@ -20,9 +20,9 @@ Atlas 提供了 Chrome / Firefox 扩展，用于把当前网页或浏览器书�
 
 ## 下载（v0.2.0）
 
-- [Chrome & Edge](/public/extension/atlas-chrome-0.2.0.zip)
+- [Chrome & Edge](/extension/atlas-chrome-0.2.0.zip)
 
-- [Firefox](/public/extension/atlas-firefox-0.2.0.xpi)
+- [Firefox](/extension/atlas-firefox-0.2.0.xpi)
 
 ## 安装
 

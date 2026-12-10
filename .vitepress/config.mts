@@ -1,6 +1,9 @@
 import { defineConfig } from "vitepress";
 import container from "markdown-it-container";
 
+// xpi 不在 vitepress 的静态资源扩展名白名单里，不加就会被当成页面并改写成 .html 链接
+process.env.VITE_EXTRA_EXTENSIONS ??= "xpi";
+
 const base = "/Atlas-Docs/";
 
 // https://vitepress.dev/reference/site-config
