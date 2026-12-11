@@ -55,6 +55,17 @@ export default defineConfig({
       });
     },
   },
+  vite: {
+    server: {
+      // 共享站只放行 mrkinte.github.io，本地开发直连会被 CORS 拦截
+      proxy: {
+        "/card-extensions": {
+          target: "https://share.mrkinte.dpdns.org",
+          changeOrigin: true,
+        },
+      },
+    },
+  },
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     logo: "/images/favicon.svg",

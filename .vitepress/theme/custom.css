@@ -31,6 +31,151 @@ html.dark .md-img-light {
   display: none;
 }
 
+.card-share-gallery {
+  margin-top: 16px;
+}
+
+.card-share-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.card-share-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background-color: var(--vp-c-bg-soft);
+  overflow: hidden;
+  transition:
+    border-color 0.2s,
+    transform 0.2s;
+}
+
+.card-share-card:hover {
+  border-color: var(--vp-c-brand-1);
+  transform: translateY(-2px);
+}
+
+.card-share-cover {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background-color: var(--vp-c-bg-alt);
+}
+
+.card-share-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-share-cover-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: var(--vp-c-text-3);
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.card-share-version {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: rgb(0 0 0 / 0.55);
+  color: #fff;
+  font-size: 12px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+
+.card-share-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  padding: 10px 12px 12px;
+}
+
+.card-share-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--vp-c-text-1);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.vp-doc .card-share-author {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--vp-c-text-2);
+  font-size: 13px;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.vp-doc .card-share-author:hover {
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+}
+
+.card-share-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.card-share-count {
+  color: var(--vp-c-text-3);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.vp-doc .card-share-download {
+  flex-shrink: 0;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background-color: var(--vp-c-brand-1);
+  color: var(--vp-c-white);
+  font-size: 12px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.vp-doc .card-share-download:hover {
+  background-color: var(--vp-c-brand-2);
+  color: var(--vp-c-white);
+}
+
+.card-share-status {
+  margin: 16px 0;
+  color: var(--vp-c-text-2);
+}
+
+.card-share-status button {
+  margin-left: 8px;
+  border: none;
+  background: none;
+  color: var(--vp-c-brand-1);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
 @media (max-width: 640px) {
   .md-cols {
     grid-auto-flow: row;

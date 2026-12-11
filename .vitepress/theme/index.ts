@@ -1,5 +1,7 @@
 import DefaultTheme from "vitepress/theme";
 import { useRouter } from "vitepress";
+import CardShareCard from "./components/CardShareCard.vue";
+import CardShareGallery from "./components/CardShareGallery.vue";
 import "./custom.css";
 
 declare global {
@@ -10,6 +12,10 @@ declare global {
 
 export default {
   extends: DefaultTheme,
+  enhanceApp({ app }) {
+    app.component("CardShareCard", CardShareCard);
+    app.component("CardShareGallery", CardShareGallery);
+  },
   setup() {
     const router = useRouter();
 
